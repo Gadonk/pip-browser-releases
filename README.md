@@ -4,7 +4,13 @@ Organize tabs into workspaces, save a set of tabs to reopen later, and view two 
 
 **[Download the latest preview for Windows x64](https://github.com/Gadonk/pip-browser-releases/releases/latest)** · [All releases](https://github.com/Gadonk/pip-browser-releases/releases)
 
-The installer and browser interface are currently in Danish. You can download Pip without a GitHub or Pip account.
+You can download Pip without a GitHub or Pip account.
+
+## Choose your language
+
+Starting with version 0.2.3, the Windows installer and Pip Browser default to English. Choose **Dansk** in the first setup dialog to start a new profile in Danish.
+
+To switch at any time, open **Settings → Language** or press **Ctrl + ,** and choose **English** or **Dansk**. Pip updates its menus immediately and remembers your choice after restarts and upgrades.
 
 ## Install Pip Browser
 
