@@ -11,7 +11,9 @@ You can download and use Pip without a GitHub or Pip account.
 - Choose **⋯ → Import browser data** to preview bookmarks and optional history from another browser. You can also import an HTML bookmarks file. Pip skips duplicates and leaves passwords and cookies behind.
 - Links that open in new tabs load in the background. To switch immediately, turn on **Settings → Tabs → Switch to new tabs opened from links**. **Ctrl + T** still takes you straight to a new blank tab.
 - Right-click the address bar or press **Shift + F10** to use **Paste and go**.
-- Invited testers can choose **Pip account → Sign in** from the profile menu. Use a dedicated test account and a unique test password. Each account has a separate local profile. Signing out returns you to your original profile. This trial does not support passkeys for Pip accounts or cross-device sync.
+- **Try saving a fictional login.** On supported HTTPS forms, Pip asks whether to save your login or update a saved password. Choose **Review**, unlock the vault and check the site and username. Confirm only after the site accepts the sign-in or password change. Updating a saved password requires your master password again.
+- **Fill a saved login.** Click the username or email field and select **Choose a login**. You decide when to submit the form. To turn off save prompts, go to **Settings → Local data → Offer to save or update passwords**.
+- **Try a Pip account.** Open the profile menu and select **Pip account → Create account** when registration is open. Use a test account and a unique test password. Each account has a separate local profile. Signing out returns you to your original profile.
 
 ## Choose your language
 
@@ -39,6 +41,7 @@ Pip verifies the signed update manifest and checks the downloaded installer agai
 ## Known limitations
 
 - **Use fictional logins only in Pip Passwords.** The vault and login suggestions are experimental and await an independent security review. Keep real passwords in your existing password manager.
+- The account preview currently has no email verification, password reset, passkeys or cross-device sync. You can use the local password vault without a Pip account.
 - Use a supported browser for MitID, online banking, and other sensitive sign-ins while Pip is in preview.
 - Workspaces share cookies and sign-in sessions. Keep passwords and other secrets out of quick notes.
 - The preview installer has no Windows code-signing certificate. Windows may show **Unknown publisher**. Download the installer only from this repository's releases and stop if you are unsure of its origin.
