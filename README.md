@@ -4,7 +4,14 @@ Organize tabs into workspaces, save a set of tabs to reopen later, and view two 
 
 **[Download the latest preview for Windows x64](https://github.com/Gadonk/pip-browser-releases/releases/latest)** · [All releases](https://github.com/Gadonk/pip-browser-releases/releases)
 
-You can download Pip without a GitHub or Pip account.
+You can download and use Pip without a GitHub or Pip account.
+
+## Try the Windows preview
+
+- Choose **⋯ → Import browser data** to preview bookmarks and optional history from another browser. You can also import an HTML bookmarks file. Pip skips duplicates and leaves passwords and cookies behind.
+- Links that open in new tabs load in the background. To switch immediately, turn on **Settings → Tabs → Switch to new tabs opened from links**. **Ctrl + T** still takes you straight to a new blank tab.
+- Right-click the address bar or press **Shift + F10** to use **Paste and go**.
+- Invited testers can choose **Pip account → Sign in** from the profile menu. Use a dedicated test account and a unique test password. Each account has a separate local profile. Signing out returns you to your original profile. This trial does not support passkeys for Pip accounts or cross-device sync.
 
 ## Choose your language
 
@@ -16,17 +23,22 @@ To switch at any time, open **Settings → Language** or press **Ctrl + ,** and 
 
 1. Open the latest release and review the known limitations.
 2. Under **Assets**, download the file named `Pip-Browser-Setup-<version>-x64.exe`. The ZIP and TAR archives contain only the download guide.
-3. Close Pip if it is running, then open the installer. It installs Pip for your Windows account and lets you add a desktop shortcut. Your default browser stays the same.
-4. Open **Pip Browser** from the Windows Start menu.
+3. Run the installer for your Windows account. Starting with installer 0.2.4, you can leave Pip open. Your default browser stays the same.
+4. If Pip is running, choose whether to restart it when setup finishes or keep working. The next time you start **Pip Browser** from the Windows Start menu, it uses the new version.
+
+If an older installer reports **DeleteFile failed** with code 5, choose **Cancel installation** and confirm. Wait for that installer to exit, then run installer 0.2.4 or later. Avoid skipping files.
 
 ## Updates
 
-By default, Pip checks GitHub for updates when it starts. To check manually, open the **⋯** menu and select the updates section. Save your work on any open pages before restarting Pip.
+If you are upgrading from 0.2.3 or earlier, the built-in updater installs on exit. To upgrade while Pip stays open, download and run the latest installer directly.
+
+By default, Pip checks GitHub for updates at startup. You can also select **⋯ → Updates → Check for updates**. Starting with Pip 0.2.4, the browser installs verified updates in the background. When an update is ready, choose **Restart now** or **At next launch**. Save your work on open pages before restarting Pip. Windows can stay running.
 
 Pip verifies the signed update manifest and checks the downloaded installer against it. You only need the `.exe` file for installation. The `latest.json` and `.sha256` files are for verification.
 
 ## Known limitations
 
+- **Use fictional logins only in Pip Passwords.** The vault and login suggestions are experimental and await an independent security review. Keep real passwords in your existing password manager.
 - Use a supported browser for MitID, online banking, and other sensitive sign-ins while Pip is in preview.
 - Workspaces share cookies and sign-in sessions. Keep passwords and other secrets out of quick notes.
 - The preview installer has no Windows code-signing certificate. Windows may show **Unknown publisher**. Download the installer only from this repository's releases and stop if you are unsure of its origin.
