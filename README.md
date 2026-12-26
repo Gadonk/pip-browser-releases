@@ -8,12 +8,17 @@ You can download and use Pip without a GitHub or Pip account.
 
 ## Try the Windows preview
 
+- **Customize the new tab page.** Pip has a new panther icon and a short animation when you first open the panther design. Select **Customize → Panther design** on a new tab to turn the design on or off.
+- **Use the bookmarks bar.** Click the star or press **Ctrl + D** to save a page below the address bar. Open **Settings → Bookmarks bar** to choose **Always**, **Only on new tabs** or **Never**. Press **Ctrl + Shift + B** to show or hide the bar.
+- **Open a bookmark in a new tab.** Middle-click or Ctrl-click it. Right-click or press **Shift + F10** to copy its address or remove it. Select **More bookmarks** to jump to the first item that does not fit. Select **All bookmarks** to search the full list.
 - Choose **⋯ → Import browser data** to preview bookmarks and optional history from another browser. You can also import an HTML bookmarks file. Pip skips duplicates and leaves passwords and cookies behind.
 - Links that open in new tabs load in the background. To switch immediately, turn on **Settings → Tabs → Switch to new tabs opened from links**. **Ctrl + T** still takes you straight to a new blank tab.
 - Right-click the address bar or press **Shift + F10** to use **Paste and go**.
 - **Try saving a fictional login.** On supported HTTPS forms, Pip asks whether to save your login or update a saved password. Choose **Review**, unlock the vault and check the site and username. Confirm only after the site accepts the sign-in or password change. Updating a saved password requires your master password again.
 - **Fill a saved login.** Click the username or email field and select **Choose a login**. You decide when to submit the form. To turn off save prompts, go to **Settings → Local data → Offer to save or update passwords**.
 - **Try a Pip account.** Open the profile menu and select **Pip account → Create account** when registration is open. Use a test account and a unique test password. Each account has a separate local profile. Signing out returns you to your original profile.
+- **Sync your appearance across Windows PCs.** Open **Pip account → Sync appearance** to share your theme, built-in background and clock setting. Save the recovery key outside Pip. Sign in on a second PC and enter the key to compare both copies before choosing which settings to use.
+- **Choose which bookmarks to sync.** Open **Pip account → Sync bookmarks and folders**. Review the full addresses and select the bookmarks and folders to include. Folder paths travel with bookmarks. Empty folders are not included. Save the separate recovery key for bookmarks outside Pip. You can use either sync option independently.
 
 ## Choose your language
 
@@ -34,14 +39,19 @@ If an older installer reports **DeleteFile failed** with code 5, choose **Cancel
 
 If you are upgrading from 0.2.3 or earlier, the built-in updater installs on exit. To upgrade while Pip stays open, download and run the latest installer directly.
 
-By default, Pip checks GitHub for updates at startup. You can also select **⋯ → Updates → Check for updates**. Starting with Pip 0.2.4, the browser installs verified updates in the background. When an update is ready, choose **Restart now** or **At next launch**. Save your work on open pages before restarting Pip. Windows can stay running.
+Select **⋯ → Updates → Update** to check for a new version. Pip also checks at startup by default. If you turned off automatic checks in an earlier version, Pip keeps that choice and waits for you to select **Update**.
+
+In 0.2.9, the button is called **Check for updates**. If your older installation cannot find the new version, run the latest installer from this page once. You can leave Pip open.
+
+Pip installs verified updates in the background. When an update is ready, choose **Restart now** or **At next launch**. Save your work on open pages before restarting Pip. Windows can stay running.
 
 Pip verifies the signed update manifest and checks the downloaded installer against it. You only need the `.exe` file for installation. The `latest.json` and `.sha256` files are for verification.
 
 ## Known limitations
 
 - **Use fictional logins only in Pip Passwords.** The vault and login suggestions are experimental and await an independent security review. Keep real passwords in your existing password manager.
-- The account preview currently has no email verification, password reset, passkeys or cross-device sync. You can use the local password vault without a Pip account.
+- The account preview currently has no email verification, password reset or passkeys. You can use the local password vault without a Pip account.
+- Sync is optional. Signing out or stopping sync removes the corresponding key from that PC. The encrypted copy remains on the server. Keep your recovery keys safe. This preview has no key reset or server deletion control. Use test data while sync is in preview.
 - Use a supported browser for MitID, online banking, and other sensitive sign-ins while Pip is in preview.
 - Workspaces share cookies and sign-in sessions. Keep passwords and other secrets out of quick notes.
 - The preview installer has no Windows code-signing certificate. Windows may show **Unknown publisher**. Download the installer only from this repository's releases and stop if you are unsure of its origin.
