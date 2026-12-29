@@ -1,4 +1,4 @@
-# Pip Browser for Windows
+# PipSurfer for Windows
 
 Organize tabs into workspaces, save a set of tabs to reopen later, and view two pages side by side.
 
@@ -6,9 +6,15 @@ Organize tabs into workspaces, save a set of tabs to reopen later, and view two 
 
 You can download and use Pip without a GitHub or Pip account.
 
+## PipSurfer 0.3.0 Alpha
+
+This public test build is under development. It uses standalone Chromium and includes ShadowSurfer. Back up your profile before upgrading. Use test data and expect incomplete features. Protected streaming, including Netflix, may fail.
+
+If you have 0.2.10 installed, open **⋯ → Updates → Update**. Once installation finishes, choose **Restart now** or **At next launch**. The installer keeps the historical Pip Browser filename for update compatibility.
+
 ## Try the Windows preview
 
-- **Customize the new tab page.** Pip has a new panther icon and a short animation when you first open the panther design. Select **Customize → Panther design** on a new tab to turn the design on or off.
+- **Meet PipSurfer.** Pip Browser has a new name. Look for the violet sparrow on Windows. Choose **Customize → PipSurfer design** on a new tab to toggle the artwork. Reduced motion skips the surfing animation.
 - **Use the bookmarks bar.** Click the star or press **Ctrl + D** to save a page below the address bar. Open **Settings → Bookmarks bar** to choose **Always**, **Only on new tabs** or **Never**. Press **Ctrl + Shift + B** to show or hide the bar.
 - **Open a bookmark in a new tab.** Middle-click or Ctrl-click it. Right-click or press **Shift + F10** to copy its address or remove it. Select **More bookmarks** to jump to the first item that does not fit. Select **All bookmarks** to search the full list.
 - Choose **⋯ → Import browser data** to preview bookmarks and optional history from another browser. You can also import an HTML bookmarks file. Pip skips duplicates and leaves passwords and cookies behind.
@@ -17,21 +23,19 @@ You can download and use Pip without a GitHub or Pip account.
 - **Try saving a fictional login.** On supported HTTPS forms, Pip asks whether to save your login or update a saved password. Choose **Review**, unlock the vault and check the site and username. Confirm only after the site accepts the sign-in or password change. Updating a saved password requires your master password again.
 - **Fill a saved login.** Click the username or email field and select **Choose a login**. You decide when to submit the form. To turn off save prompts, go to **Settings → Local data → Offer to save or update passwords**.
 - **Try a Pip account.** Open the profile menu and select **Pip account → Create account** when registration is open. Use a test account and a unique test password. Each account has a separate local profile. Signing out returns you to your original profile.
-- **Sync your appearance across Windows PCs.** Open **Pip account → Sync appearance** to share your theme, built-in background and clock setting. Save the recovery key outside Pip. Sign in on a second PC and enter the key to compare both copies before choosing which settings to use.
-- **Choose which bookmarks to sync.** Open **Pip account → Sync bookmarks and folders**. Review the full addresses and select the bookmarks and folders to include. Folder paths travel with bookmarks. Empty folders are not included. Save the separate recovery key for bookmarks outside Pip. You can use either sync option independently.
+- **Test appearance sync.** Open **Pip account → Sync appearance** to share your theme, built-in background and clock setting.
+- **Test bookmark sync.** Use **Pip account → Sync bookmarks and folders** to choose what to include. New account-managed copies do not require a separate personal key. Keep any existing recovery keys safe.
 
-## Choose your language
+## Language
 
-Starting with version 0.2.3, the Windows installer and Pip Browser default to English. Choose **Dansk** in the first setup dialog to start a new profile in Danish.
+PipSurfer 0.3.0 Alpha and Windows Setup are available in English only. Your earlier language preference is preserved.
 
-To switch at any time, open **Settings → Language** or press **Ctrl + ,** and choose **English** or **Dansk**. Pip updates its menus immediately and remembers your choice after restarts and upgrades.
-
-## Install Pip Browser
+## Install PipSurfer
 
 1. Open the latest release and review the known limitations.
 2. Under **Assets**, download the file named `Pip-Browser-Setup-<version>-x64.exe`. The ZIP and TAR archives contain only the download guide.
 3. Run the installer for your Windows account. Starting with installer 0.2.4, you can leave Pip open. Your default browser stays the same.
-4. If Pip is running, choose whether to restart it when setup finishes or keep working. The next time you start **Pip Browser** from the Windows Start menu, it uses the new version.
+4. If Pip is running, choose whether to restart it when setup finishes or keep working. The next time you start **PipSurfer** from the Windows Start menu, it uses the new version.
 
 If an older installer reports **DeleteFile failed** with code 5, choose **Cancel installation** and confirm. Wait for that installer to exit, then run installer 0.2.4 or later. Avoid skipping files.
 
@@ -48,6 +52,8 @@ Pip installs verified updates in the background. When an update is ready, choose
 Pip verifies the signed update manifest and checks the downloaded installer against it. You only need the `.exe` file for installation. The `latest.json` and `.sha256` files are for verification.
 
 ## Known limitations
+
+- Two-PC sync, Windows default browser selection, extension compatibility and protected playback are still being tested. Netflix may report E100. Keep a backup and use test data. Report installation or update failures with the Windows version and error text, without credentials.
 
 - **Use fictional logins only in Pip Passwords.** The vault and login suggestions are experimental and await an independent security review. Keep real passwords in your existing password manager.
 - The account preview currently has no email verification, password reset or passkeys. You can use the local password vault without a Pip account.
