@@ -6,11 +6,13 @@ Organize tabs into workspaces, save a set of tabs to reopen later, and view two 
 
 You can download and use Pip without a GitHub or Pip account.
 
-## PipSurfer 0.3.0 Alpha
+## PipSurfer 0.3.1 Alpha
 
 This public test build is under development. It uses standalone Chromium and includes ShadowSurfer. Back up your profile before upgrading. Use test data and expect incomplete features. Protected streaming, including Netflix, may fail.
 
-If you have 0.2.10 installed, open **⋯ → Updates → Update**. Once installation finishes, choose **Restart now** or **At next launch**. The installer keeps the historical Pip Browser filename for update compatibility.
+This performance update checks program files in parallel and loads the selected tab first during session restore.
+
+If you have 0.3.0 or 0.2.10 installed, open **⋯ → Updates → Update**. Once installation finishes, choose **Restart now** or **At next launch**. The installer keeps the historical Pip Browser filename for update compatibility.
 
 ## Try the Windows preview
 
@@ -28,7 +30,7 @@ If you have 0.2.10 installed, open **⋯ → Updates → Update**. Once installa
 
 ## Language
 
-PipSurfer 0.3.0 Alpha and Windows Setup are available in English only. Your earlier language preference is preserved.
+PipSurfer 0.3.1 Alpha and Windows Setup are available in English only. Your earlier language preference is preserved.
 
 ## Install PipSurfer
 
